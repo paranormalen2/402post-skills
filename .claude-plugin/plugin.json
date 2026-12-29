@@ -1,6 +1,6 @@
 {
   "name": "402post",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find third-party APIs, MCP servers and agent services, and post your own listing on 402post.com.",
   "author": { "name": "Georgi Kalchev", "url": "https://402post.com" },
   "homepage": "https://402post.com",

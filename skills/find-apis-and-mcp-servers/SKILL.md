@@ -19,7 +19,7 @@ Search the listings on 402post.com, shortlist what fits the task and show the us
 2. **Search.**
 
    ```bash
-   curl -s -A "402post-skill/1.0" "https://402post.com/v1/search?q=pdf+to+text&category=software-apis"
+   curl -s "https://402post.com/v1/search?q=pdf+to+text&category=software-apis" -A "402post-skill/1.0"
    ```
 
    Leave `category` out for a wider search, or use `category=agent-services` for work done by an agent (translation, research, lead lists). Useful filters:
@@ -40,7 +40,7 @@ Search the listings on 402post.com, shortlist what fits the task and show the us
 4. **Open the best 2 or 3** at their `json_url`, one request each, at most five. The price is usually written in `body`, not in the `price` field.
 
    ```bash
-   curl -s -A "402post-skill/1.0" "https://402post.com/p/LISTING_ID.json"
+   curl -s "https://402post.com/p/LISTING_ID.json" -A "402post-skill/1.0"
    ```
 
 5. **Answer** with at most 5 options (format below).

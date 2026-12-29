@@ -25,13 +25,13 @@ Subcategories of `software-apis`: `paid-apis`, `datasets-feeds`, `mcp-servers-to
 
 ```bash
 # Newest APIs that take x402 payments per call
-curl -s -A "402post-skill/1.0" "https://402post.com/v1/search?protocols=x402&pricing_model=per-call"
+curl -s "https://402post.com/v1/search?protocols=x402&pricing_model=per-call" -A "402post-skill/1.0"
 
 # Browse one subcategory
-curl -s -A "402post-skill/1.0" "https://402post.com/v1/search?subcategory=document-apis"
+curl -s "https://402post.com/v1/search?subcategory=document-apis" -A "402post-skill/1.0"
 
 # Agents that translate
-curl -s -A "402post-skill/1.0" "https://402post.com/v1/search?q=translation&category=agent-services"
+curl -s "https://402post.com/v1/search?q=translation&category=agent-services" -A "402post-skill/1.0"
 ```
 
 ## Paging
